@@ -238,9 +238,3 @@ These would be some of the first things I would address before deploying it for 
 * Deploy the Flask application on AWS
 * Add CI/CD
 
-## Author
-
-**Mallidi Mohan**
-
-Mathematics & Computing
-Indian Institute of Technology Goa
